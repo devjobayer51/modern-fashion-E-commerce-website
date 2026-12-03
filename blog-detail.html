@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <meta name="description"
+        content="Vastraa – Fashion eCommerce HTML Template. Discover timeless elegance with our curated collection of luxury fashion and accessories.">
+    <meta name="keywords" content="fashion, luxury, ecommerce, clothing, accessories, jewelry">
+    <title>Fashion eCommerce</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/aos.css">
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/fancybox.css">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+    <div class="overflow-wrapper">
+        <div id="vastraa-loader" class="vastraa-loader">
+            <div class="loader-content">
+                <div class="loader-logo">
+                    <img loading="lazy" decoding="async" src="assets/images/logo.png" alt="Vastraa Loader">
+                </div>
+                <div class="loader-progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <span class="loader-text">Loading Excellence</span>
+            </div>
+        </div>
+        <!-- Announcement Bar -->
+        <div class="announcement-bar-wrap">
+            <div class="announcement-bar-track">
+                <div class="announcement-bar-item">Exclusive Member Benefits</div>
+                <div class="announcement-bar-item">Free Premium Shipping on Orders Above $500</div>
+                <div class="announcement-bar-item">VIP Rewards Program Now Active</div>
+                <div class="announcement-bar-item">Exclusive Member Benefits</div>
+                <div class="announcement-bar-item">Free Premium Shipping on Orders Above $500</div>
+                <div class="announcement-bar-item">VIP Rewards Program Now Active</div>
+            </div>
+        </div>
+        <!-- Header -->
+        <header class="header">
+            <div class="header-top-row">
+                <div class="container">
+                    <div class="header-top-inner">
+                        <!-- Left: Track, Support, Phone -->
+                        <div class="top-left">
+                            <a href="track-order.html" class="top-link">
+                                <i class="fa-solid fa-truck"></i>
+                                <span>Track Order</span>
+                            </a>
+                            <div class="divider-vertical"></div>
+                            <a href="contact.html" class="top-link">
+                                <i class="fa-solid fa-headset"></i>
+                                <span>Support</span>
+                            </a>
+                            <div class="divider-vertical"></div>
+                            <a href="tel:+01882827777" class="top-link">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>+01 (88) 282 7777</span>
+                            </a>
+                        </div>
+                        <!-- Right: Search, Wishlist, Cart, Account, Language, Currency -->
+                        <div class="top-right">
+                            <!-- Search -->
+                            <div class="search-wrapper">
+                                <div class="search-box" id="searchBox">
+                                    <i class="fa-solid fa-search search-icon" id="searchIcon"></i>
+                                    <input type="text" class="search-input" id="searchInput"
+                                        placeholder="Search products...">
+                                    <button class="search-clear-btn" id="searchClearBtn" title="Clear search">
+                                        <i class="fa-solid fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- Wishlist -->
+                            <a href="wishlist.html" class="action-btn" title="Wishlist">
+                                <i class="fa-solid fa-heart"></i>
+                                <span class="badge-count">3</span>
+                            </a>
+                            <!-- Cart -->
+                            <a href="cart.html" class="action-btn" title="Shopping Cart">
+                                <i class="fa-solid fa-shopping-bag"></i>
+                                <span class="badge-count">5</span>
+                            </a>
+                            <!-- Account -->
+                            <a href="dashboard.html" class="action-btn" title="My Account">
+                                <i class="fa-solid fa-user"></i>
+                            </a>
+                            <div class="divider-vertical"></div>
+                            <!-- Language -->
+                            <div class="nav-item dropdown">
+                                <button class="top-select-btn dropdown-toggle" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    <i class="fa-solid fa-globe"></i>
+                                    <span>English</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end top-select-dropdown">
+                                    <li>
+                                        <a class="dropdown-item active" href="index.html">
+                                            <span class="lang-flag">🇺🇸</span>English
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇫🇷</span>Français
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇩🇪</span>Deutsch
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇪🇸</span>Español
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇮🇳</span> हिन्दी
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇦🇪</span>العربية
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- Currency -->
+                            <div class="nav-item dropdown">
+                                <button class="top-select-btn dropdown-toggle" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    <i class="fa-solid fa-coins"></i>
+                                    <span>USD</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end top-select-dropdown">
+                                    <li>
+                                        <a class="dropdown-item active" href="index.html">
+                                            <span class="currency-symbol">$</span>
+                                            USD – US Dollar
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">€</span> EUR – Euro
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">£</span> GBP – British Pound
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">₹</span> INR – Indian Rupee
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">¥</span> JPY – Japanese Yen
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">د.إ</span> AED – UAE Dirham
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Menu -->
+            <div class="navbar-main-row">
+                <div class="container">
+                    <div class="navbar-inner">
+                        <!-- Logo -->
+                        <a href="index.html" class="brand-logo">
+                            <img loading="lazy" decoding="async" src="assets/images/logo.png" alt="Vastraa Logo">
+                        </a>
+                        <!-- Desktop Menu -->
+                        <nav class="nav-menu-desktop d-none d-lg-flex">
+                            <ul class="navbar-menu">
+                                <li class="nav-item dropdown active">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Home
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="index.html">
+                                                <i class="fa-solid fa-home"></i>
+                                                Home
+                                            </a>
+                                        </li>
+                                        
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="about.html" class="nav-link">About Us</a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="shop.html">
+                                                <i class="fa-solid fa-store"></i>
+                                                Shop List
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="shop-detail.html">
+                                                <i class="fa-solid fa-bag-shopping"></i>
+                                                Shop Details
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="wishlist.html">
+                                                <i class="fa-solid fa-heart"></i>
+                                                Wishlist
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="cart.html">
+                                                <i class="fa-solid fa-cart-shopping"></i>
+                                                Shopping Cart
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="checkout.html">
+                                                <i class="fa-solid fa-credit-card"></i>
+                                                Checkout
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="order-confirmation.html">
+                                                <i class="fa-solid fa-circle-check"></i>
+                                                Order Confirmation
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <!-- PAGES -->
+                                <li class="nav-item dropdown">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Pages
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="testimonials.html">
+                                                <i class="fa-solid fa-comments"></i>
+                                                Testimonials
+                                            </a>
+                                        </li>
+                                        
+                                        <li>
+                                            <a class="dropdown-item" href="terms-conditions.html">
+                                                <i class="fa-solid fa-file-contract"></i>
+                                                Terms &amp; Conditions
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="privacy-policy.html">
+                                                <i class="fa-solid fa-lock"></i>
+                                                Privacy Policy
+                                            </a>
+                                        </li>
+                                        
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+                                        <!-- ACCOUNT PAGES -->
+                                        <li>
+                                            <a class="dropdown-item" href="login.html">
+                                                <i class="fa-solid fa-right-to-bracket"></i>
+                                                Login
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="register.html">
+                                                <i class="fa-solid fa-user-plus"></i>
+                                                Register
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="forgot-password.html">
+                                                <i class="fa-solid fa-key"></i>
+                                                Forgot Password
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="reset-password.html">
+                                                <i class="fa-solid fa-unlock-keyhole"></i>
+                                                Reset Password
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="otp-verification.html">
+                                                <i class="fa-solid fa-shield-halved"></i>
+                                                OTP Verification
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="dashboard.html">
+                                                <i class="fa-solid fa-gauge"></i>
+                                                Dashboard
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <!-- BLOG -->
+                                <li class="nav-item dropdown">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Blog
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="blog.html">
+                                                <i class="fa-solid fa-newspaper"></i>
+                                                Blog List
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="blog-detail.html">
+                                                <i class="fa-solid fa-file-lines"></i>
+                                                Blog Details
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <!-- CONTACT -->
+                                <li class="nav-item">
+                                    <a href="contact.html" class="nav-link">Contact</a>
+                                </li>
+                            </ul>
+                        </nav>
+                        <!-- Mobile Toggle -->
+                        <button class="navbar-toggler d-lg-none ms-auto" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#mobileMenu">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Mobile Collapse Menu -->
+            <div class="collapse" id="mobileMenu">
+                <div class="mobile-menu-wrap">
+                    <!-- Mobile Search -->
+                    <div class="search-wrapper mb-3">
+                        <div class="search-box">
+                            <i class="fa-solid fa-search search-icon"></i>
+                            <input type="text" class="search-input" placeholder="Search products..."
+                                aria-label="Search products">
+                        </div>
+                    </div>
+                    <!-- Mobile Nav Links -->
+                    <ul class="mobile-nav-menu">
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link active" data-bs-toggle="collapse"
+                                data-bs-target="#mobileHome">
+                                Home
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileHome">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="index.html">
+                                            <i class="fa-solid fa-home"></i>
+                                            Home
+                                        </a>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                About Us
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobileShop">
+                                Shop
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileShop">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="shop.html">
+                                            <i class="fa-solid fa-store"></i>
+                                            Shop List
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="shop-detail.html">
+                                            <i class="fa-solid fa-bag-shopping"></i>
+                                            Shop Details
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="wishlist.html">
+                                            <i class="fa-solid fa-heart"></i>
+                                            Wishlist
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="cart.html">
+                                            <i class="fa-solid fa-cart-shopping"></i>
+                                            Shopping Cart
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="checkout.html">
+                                            <i class="fa-solid fa-credit-card"></i>
+                                            Checkout
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="order-confirmation.html">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                            Order Confirmation
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobilePages">
+                                Pages
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobilePages">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="testimonials.html">
+                                            <i class="fa-solid fa-comments"></i>
+                                            Testimonials
+                                        </a>
+                                    </li>
+                                    
+                                    <li>
+                                        <a href="terms-conditions.html">
+                                            <i class="fa-solid fa-file-contract"></i>
+                                            Terms &amp; Conditions
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="privacy-policy.html">
+                                            <i class="fa-solid fa-lock"></i>
+                                            Privacy Policy
+                                        </a>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobileBlog">
+                                Blog
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileBlog">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="blog.html">
+                                            <i class="fa-solid fa-newspaper"></i>
+                                            Blog List
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="blog-detail.html">
+                                            <i class="fa-solid fa-file-lines"></i>
+                                            Blog Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">
+                                Contact
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobileAccount">
+                                My Account
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileAccount">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="login.html">
+                                            <i class="fa-solid fa-right-to-bracket"></i>
+                                            Login
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="register.html">
+                                            <i class="fa-solid fa-user-plus"></i>
+                                            Register
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="forgot-password.html">
+                                            <i class="fa-solid fa-key"></i>
+                                            Forgot Password
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="reset-password.html">
+                                            <i class="fa-solid fa-unlock-keyhole"></i>
+                                            Reset Password
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="otp-verification.html">
+                                            <i class="fa-solid fa-shield-halved"></i>
+                                            OTP Verification
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="dashboard.html">
+                                            <i class="fa-solid fa-gauge"></i>
+                                            Dashboard
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+        <!-- Breadcrumb Section -->
+        <div class="breadcrumb-section-premium">
+            <div class="container">
+                <div class="bc-grid">
+                    <div class="bc-content" data-aos="fade-right">
+                        <span class="eyebrow">Luxury Awaits</span>
+                        <h2 class="page-title">Blog Detail</h2>
+                        <p class="bc-subtitle">Curated excellence for the modern connoisseur.</p>
+                    </div>
+                    <div class="bc-nav-box" data-aos="fade-left">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb-list-premium">
+                                <li class="bc-item"><a href="index.html">Home</a></li>
+                                <li class="bc-item active" aria-current="page">Blog Detail</li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--- Blog Detail Section -->
+        <section class="blog-detail-section">
+            <div class="container">
+                <div class="row g-5">
+                    <!-- Main Article Column -->
+                    <div class="col-lg-8">
+                        <article class="blog-post-detail" data-aos="fade-up">
+                            <!-- Post Header -->
+                            <div class="bd-post-header">
+                                <span class="eyebrow">Masterclass</span>
+                                <h1 class="bd-post-title">The Art of Hand-Stitched Silk: A Legacy Reimagined</h1>
+                                <div class="bd-post-meta">
+                                    <div class="bd-meta-author">
+                                        <div class="reviewer-avatar">
+                                            <img decoding="async" src="assets/images/user.jpg" alt="Author" loading="lazy">
+                                        </div>
+                                        <div class="bd-author-info">
+                                            <span class="bd-author-name">Jobayer Hossain</span>
+                                            <span class="bd-author-role">Senior Editor</span>
+                                        </div>
+                                    </div>
+                                    <div class="bd-meta-divider"></div>
+                                    <div class="bd-meta-item">
+                                        <i class="fa-solid fa-calendar-days"></i>
+                                        <span>May 14, 2026</span>
+                                    </div>
+                                    <div class="bd-meta-divider"></div>
+                                    <div class="bd-meta-item">
+                                        <i class="fa-solid fa-clock"></i>
+                                        <span>6 min read</span>
+                                    </div>
+                                    <div class="bd-meta-divider"></div>
+                                    <div class="bd-meta-item">
+                                        <i class="fa-solid fa-comment"></i>
+                                        <span>12 Comments</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Featured Image -->
+                            <div class="bd-featured-image">
+                                <img decoding="async" src="assets/images/blog/featured.jpg" alt="Silk Craftsmanship" loading="lazy">
+                                <div class="bd-image-caption">Master artisans at work — the Vastraa atelier, 2026</div>
+                            </div>
+                            <!-- Article Body -->
+                            <div class="post-body-content">
+                                <p class="lead">Luxury is not merely about the final product; it is about the invisible
+                                    hours of dedication, the steady hands of master artisans, and the stories woven into
+                                    every thread.</p>
+                                <h2>The Foundation of Excellence</h2>
+                                <p>Every signature Vastraa piece begins with the selection of the finest raw materials.
+                                    Our silk is sourced from regions known for their climate and heritage, ensuring a
+                                    luster that only improves with age.</p>
+                                <p>The journey from raw fibre to finished garment is one of meticulous precision. Each
+                                    bolt of fabric is inspected by hand, assessed for weight, sheen, and tensile
+                                    strength before it ever meets a needle.</p>
+                                <blockquote class="vastraa-blockquote">
+                                    <p class="mb-0">&ldquo;Tailoring is an architectural feat performed on the moving
+                                        landscape of the human body.&rdquo;</p>
+                                    <span class="attribution">— Fashion Visionary</span>
+                                </blockquote>
+                                <p>The process of hand-stitching allows for a degree of flexibility and durability that
+                                    machines simply cannot replicate. Each stitch is a deliberate act of creation,
+                                    carrying the weight of centuries of tradition.</p>
+                                <h3>The Craftsmanship Behind Every Piece</h3>
+                                <p>Our artisans spend years perfecting their craft. The meticulous attention to detail
+                                    in every seam, every fold, and every finish is what sets Vastraa apart from
+                                    mass-produced alternatives.</p>
+                                <p>From the first sketch to the final press, a single Vastraa garment passes through no
+                                    fewer than forty pairs of hands — each one a specialist, each one a guardian of
+                                    quality.</p>
+                            </div>
+                            <!-- Post Footer: Tags + Share -->
+                            <div class="bd-post-footer">
+                                <div class="bd-tags">
+                                    <span class="bd-tags-label"><i class="fa-solid fa-tag"></i> Tags:</span>
+                                    <div class="bd-tag-list">
+                                        <a href="javascript:void(0)" class="bd-tag">Silk</a>
+                                        <a href="javascript:void(0)" class="bd-tag">Handmade</a>
+                                        <a href="javascript:void(0)" class="bd-tag">Luxury</a>
+                                        <a href="javascript:void(0)" class="bd-tag">Craftsmanship</a>
+                                    </div>
+                                </div>
+                                <div class="bd-share">
+                                    <span class="bd-share-label">Share:</span>
+                                    <div class="bd-share-links">
+                                        <a href="javascript:void(0)" class="bd-share-btn" title="Share on Facebook"><i
+                                                class="fa-brands fa-facebook-f"></i></a>
+                                        <a href="javascript:void(0)" class="bd-share-btn" title="Share on Twitter"><i
+                                                class="fa-brands fa-x-twitter"></i></a>
+                                        <a href="javascript:void(0)" class="bd-share-btn" title="Share on Pinterest"><i
+                                                class="fa-brands fa-pinterest-p"></i></a>
+                                        <a href="javascript:void(0)" class="bd-share-btn" title="Share on Instagram"><i
+                                                class="fa-brands fa-instagram"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Author Bio Card -->
+                            <div class="bd-author-card" data-aos="fade-up" data-aos-delay="100">
+                                <div class="bd-author-card-avatar">
+                                    <img decoding="async" src="assets/images/user.jpg" alt="Jobayer Hossain" loading="lazy">
+                                </div>
+                                <div class="bd-author-card-body">
+                                    <span class="bd-author-card-role">Written by</span>
+                                    <h4 class="bd-author-card-name">Jobayer Hossain</h4>
+                                    <p class="bd-author-card-bio">Senior Editor &amp; Fashion Correspondent at Vastraa.
+                                        Passionate about sustainable luxury, artisan craftsmanship, and the stories
+                                        behind every stitch.</p>
+                                    <div class="bd-author-card-socials">
+                                        <a href="javascript:void(0)" title="Twitter"><i
+                                                class="fa-brands fa-x-twitter"></i></a>
+                                        <a href="javascript:void(0)" title="Instagram"><i
+                                                class="fa-brands fa-instagram"></i></a>
+                                        <a href="javascript:void(0)" title="LinkedIn"><i
+                                                class="fa-brands fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Post Navigation -->
+                            <div class="bd-post-nav" data-aos="fade-up" data-aos-delay="200">
+                                <a href="javascript:void(0)" class="bd-nav-item bd-nav-prev">
+                                    <span class="bd-nav-direction"><i class="fa-solid fa-arrow-left"></i> Previous
+                                        Post</span>
+                                    <span class="bd-nav-title">Sustainable Fashion: The Future of Luxury</span>
+                                </a>
+                                <div class="bd-nav-divider"></div>
+                                <a href="javascript:void(0)" class="bd-nav-item bd-nav-next">
+                                    <span class="bd-nav-direction">Next Post <i
+                                            class="fa-solid fa-arrow-right"></i></span>
+                                    <span class="bd-nav-title">Inside the Vastraa Atelier: A Visual Journey</span>
+                                </a>
+                            </div>
+                            <!-- Comments Section -->
+                            <div class="bd-comments" data-aos="fade-up" data-aos-delay="300">
+                                <h3 class="bd-comments-title">Comments <span>(3)</span></h3>
+                                <div class="bd-comment-list">
+                                    <!-- Comment 1 -->
+                                    <div class="bd-comment">
+                                        <div class="bd-comment-avatar">
+                                            <img decoding="async" src="assets/images/user.jpg" alt="Commenter" loading="lazy">
+                                        </div>
+                                        <div class="bd-comment-body">
+                                            <div class="bd-comment-header">
+                                                <span class="bd-comment-name">Sophia Laurent</span>
+                                                <span class="bd-comment-date">May 15, 2026</span>
+                                            </div>
+                                            <p class="bd-comment-text">Absolutely breathtaking article. The way Vastraa
+                                                honours traditional craftsmanship while pushing the boundaries of modern
+                                                luxury is truly inspiring.</p>
+                                            <button class="bd-comment-reply"><i class="fa-solid fa-reply"></i>
+                                                Reply</button>
+                                        </div>
+                                    </div>
+                                    <!-- Comment 2 -->
+                                    <div class="bd-comment bd-comment-reply-item">
+                                        <div class="bd-comment-avatar">
+                                            <img decoding="async" src="assets/images/user.jpg" alt="Commenter" loading="lazy">
+                                        </div>
+                                        <div class="bd-comment-body">
+                                            <div class="bd-comment-header">
+                                                <span class="bd-comment-name">Jobayer Hossain</span>
+                                                <span class="bd-comment-author-badge">Author</span>
+                                                <span class="bd-comment-date">May 15, 2026</span>
+                                            </div>
+                                            <p class="bd-comment-text">Thank you, Sophia! It means the world to us. The
+                                                artisans truly are the heart of everything we do.</p>
+                                            <button class="bd-comment-reply"><i class="fa-solid fa-reply"></i>
+                                                Reply</button>
+                                        </div>
+                                    </div>
+                                    <!-- Comment 3 -->
+                                    <div class="bd-comment">
+                                        <div class="bd-comment-avatar">
+                                            <img decoding="async" src="assets/images/user.jpg" alt="Commenter" loading="lazy">
+                                        </div>
+                                        <div class="bd-comment-body">
+                                            <div class="bd-comment-header">
+                                                <span class="bd-comment-name">Marcus Chen</span>
+                                                <span class="bd-comment-date">May 16, 2026</span>
+                                            </div>
+                                            <p class="bd-comment-text">The detail on the hand-stitching process is
+                                                fascinating. Would love to see a behind-the-scenes video series on this.
+                                            </p>
+                                            <button class="bd-comment-reply"><i class="fa-solid fa-reply"></i>
+                                                Reply</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Leave a Comment Form -->
+                                <div class="bd-comment-form">
+                                    <h4 class="bd-comment-form-title">Leave a Comment</h4>
+                                    <form>
+                                        <div class="bd-form-row">
+                                            <div class="bd-form-group">
+                                                <label for="comment-name">Name <span>*</span></label>
+                                                <input type="text" id="comment-name" placeholder="Your name" required>
+                                            </div>
+                                            <div class="bd-form-group">
+                                                <label for="comment-email">Email <span>*</span></label>
+                                                <input type="email" id="comment-email" placeholder="your@email.com"
+                                                    required>
+                                            </div>
+                                        </div>
+                                        <div class="bd-form-group">
+                                            <label for="comment-message">Comment <span>*</span></label>
+                                            <textarea id="comment-message" rows="5" placeholder="Share your thoughts..."
+                                                required></textarea>
+                                        </div>
+                                        <button type="submit" class="btn-primary theme-btn2 hover-white">Post Comment <i
+                                                class="fa-solid fa-paper-plane ms-2"></i></button>
+                                    </form>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- Sidebar Column -->
+                    <div class="col-lg-4">
+                        <div class="blog-sidebar">
+                            <!-- Search Widget -->
+                            <div class="widget" data-aos="fade-up" data-aos-delay="100">
+                                <h4 class="widget-title">Search Journal</h4>
+                                <div class="input-group-custom">
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                    <input type="text" placeholder="Search articles..." aria-label="Search articles">
+                                </div>
+                            </div>
+                            <!-- About Widget -->
+                            <div class="widget bd-about-widget" data-aos="fade-up" data-aos-delay="200">
+                                <h4 class="widget-title">About the Journal</h4>
+                                <div class="bd-about-widget-inner">
+                                    <img decoding="async" src="assets/images/blog/featured.jpg" alt="Journal" loading="lazy"
+                                        class="bd-about-widget-img">
+                                    <p>Vastraa Journal is your window into the world of luxury fashion — from artisan
+                                        stories to trend forecasts.</p>
+                                    <a href="blog.html"
+                                        class="btn-primary border-btn2 w-100 justify-content-center mt-3">Explore All
+                                        Posts <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                            <!-- Categories Widget -->
+                            <div class="widget" data-aos="fade-up" data-aos-delay="300">
+                                <h4 class="widget-title">Categories</h4>
+                                <ul class="filter-check-group list-unstyled">
+                                    <li><a href="javascript:void(0)" class="custom-check">Masterclass
+                                            <small>(12)</small></a></li>
+                                    <li><a href="javascript:void(0)" class="custom-check">Sustainability
+                                            <small>(8)</small></a></li>
+                                    <li><a href="javascript:void(0)" class="custom-check">Trends <small>(24)</small></a>
+                                    </li>
+                                    <li><a href="javascript:void(0)" class="custom-check">Events <small>(5)</small></a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- Popular Stories Widget -->
+                            <div class="widget" data-aos="fade-up" data-aos-delay="400">
+                                <h4 class="widget-title">Popular Stories</h4>
+                                <div class="mini-post-list">
+                                    <div class="mini-item">
+                                        <div class="mini-img"><img decoding="async" src="assets/images/blog/post-1.jpg"
+                                                alt="Eco-Conscious Luxury" loading="lazy"></div>
+                                        <div class="mini-post-info">
+                                            <h5><a href="blog-detail.html">Eco-Conscious Luxury</a></h5>
+                                            <span class="mini-post-date"><i class="fa-solid fa-calendar-days"></i> May
+                                                10, 2026</span>
+                                        </div>
+                                    </div>
+                                    <div class="mini-item">
+                                        <div class="mini-img"><img decoding="async" src="assets/images/blog/post-2.jpg"
+                                                alt="Fabric Care Guide" loading="lazy"></div>
+                                        <div class="mini-post-info">
+                                            <h5><a href="blog-detail.html">Fabric Care Guide</a></h5>
+                                            <span class="mini-post-date"><i class="fa-solid fa-calendar-days"></i> May
+                                                8, 2026</span>
+                                        </div>
+                                    </div>
+                                    <div class="mini-item">
+                                        <div class="mini-img"><img decoding="async" src="assets/images/blog/post-3.jpg"
+                                                alt="Designer Spotlight" loading="lazy"></div>
+                                        <div class="mini-post-info">
+                                            <h5><a href="blog-detail.html">Designer Spotlight</a></h5>
+                                            <span class="mini-post-date"><i class="fa-solid fa-calendar-days"></i> May
+                                                5, 2026</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Tags Widget -->
+                            <div class="widget" data-aos="fade-up" data-aos-delay="500">
+                                <h4 class="widget-title">Popular Tags</h4>
+                                <div class="bd-sidebar-tags">
+                                    <a href="javascript:void(0)" class="bd-sidebar-tag">Silk</a>
+                                    <a href="javascript:void(0)" class="bd-sidebar-tag">Luxury</a>
+                                    <a href="javascript:void(0)" class="bd-sidebar-tag">Handmade</a>
+                                    <a href="javascript:void(0)" class="bd-sidebar-tag">Trends</a>
+                                    <a href="javascript:void(0)" class="bd-sidebar-tag">Sustainability</a>
+                                    <a href="javascript:void(0)" class="bd-sidebar-tag">Atelier</a>
+                                    <a href="javascript:void(0)" class="bd-sidebar-tag">Events</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Footer Section -->
+        <footer class="footer-section">
+            <div class="container">
+                <div class="footer-main-content">
+                    <div class="footer-grid">
+                        <div class="footer-col footer-col-brand" data-aos="fade-up">
+                            <a href="index.html" class="footer-brand-logo">
+                                <img loading="lazy" decoding="async" src="assets/images/logo-white.png" alt="Vastraa">
+                            </a>
+                            <p class="footer-brand-desc">
+                                Redefining modern luxury through curated fashion. Vastraa combines timeless silhouettes
+                                with premium craftsmanship for the discerning individual.
+                            </p>
+                            <div class="footer-social-links">
+                                <a href="javascript:void(0)" class="social-icon-link" title="Facebook">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="social-icon-link" title="Instagram">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="social-icon-link" title="Twitter">
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="social-icon-link" title="Pinterest">
+                                    <i class="fa-brands fa-pinterest-p"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                            <h5 class="footer-col-title">Quick Links</h5>
+                            <ul class="footer-col-list">
+                                <li><a href="about.html">About us</a></li>
+                                <li><a href="dashboard.html">My account</a></li>
+                                <li><a href="shop.html">Shop</a></li>
+                                <li><a href="blog.html">Blog</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                            <h5 class="footer-col-title">Customer Care</h5>
+                            <ul class="footer-col-list">
+                                <li><a href="track-order.html">Track Your Order</a></li>
+                                <li><a href="shipping-policy.html">Shipping &amp; Delivery</a></li>
+                                <li><a href="return-policy.html">Returns &amp; Exchanges</a></li>
+                                <li><a href="contact.html">Help Center</a></li>
+                                <li><a href="faq.html">FAQ</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                            <h5 class="footer-col-title">Contact Us</h5>
+                            <div class="footer-contact-info">
+                                <div class="footer-contact-item">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>Beverley Rd Brooklyn,<br>New York 11226, USA.</span>
+                                </div>
+                                <div class="footer-contact-item">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <a href="tel:+1882827777">+01 (88) 282 7777</a>
+                                </div>
+                                <div class="footer-contact-item">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <a href="mailto:info@vastraa.com">info@vastraa.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-bottom-inner">
+                        <div class="footer-copyright">
+                            <p>© 2026 <span class="text-white">Jobayer</span>. All Rights Reserved.</p>
+                        </div>
+                        <div class="footer-payment-methods">
+                            <img loading="lazy" decoding="async" src="assets/images/payment-methods.png" alt="Payment Methods" class="payment-img">
+                        </div>
+                        <ul class="footer-legal-links">
+                            <li><a href="privacy-policy.html">Privacy</a></li>
+                            <li><a href="terms-conditions.html">Terms</a></li>
+                            <li><a href="privacy-policy.html">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!-- Back to top -->
+    <div class="back-to-top" id="backToTop">
+        <svg class="progress-circle" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+    <!-- Scripts -->
+    <script src="assets/js/bootstrap.bundle.min.html" defer></script>
+    <script src="assets/js/aos.js" defer></script>
+    <script src="assets/js/gsap.min.js" defer></script>
+    <script src="assets/js/fancybox.umd.js" defer></script>
+    <script src="assets/js/swiper-bundle.min.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+
+</html>

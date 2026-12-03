@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <meta name="description"
+        content="Vastraa – Fashion eCommerce HTML Template. Discover timeless elegance with our curated collection of luxury fashion and accessories.">
+    <meta name="keywords" content="fashion, luxury, ecommerce, clothing, accessories, jewelry">
+    <title>Fashion eCommerce</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/aos.css">
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/fancybox.css">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+    <div class="overflow-wrapper">
+        <div id="vastraa-loader" class="vastraa-loader">
+            <div class="loader-content">
+                <div class="loader-logo">
+                    <img loading="lazy" decoding="async" src="assets/images/logo.png" alt="Vastraa Loader">
+                </div>
+                <div class="loader-progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <span class="loader-text">Loading Excellence</span>
+            </div>
+        </div>
+        <!-- Announcement Bar -->
+        <div class="announcement-bar-wrap">
+            <div class="announcement-bar-track">
+                <div class="announcement-bar-item">Exclusive Member Benefits</div>
+                <div class="announcement-bar-item">Free Premium Shipping on Orders Above $500</div>
+                <div class="announcement-bar-item">VIP Rewards Program Now Active</div>
+                <div class="announcement-bar-item">Exclusive Member Benefits</div>
+                <div class="announcement-bar-item">Free Premium Shipping on Orders Above $500</div>
+                <div class="announcement-bar-item">VIP Rewards Program Now Active</div>
+            </div>
+        </div>
+        <!-- Header -->
+        <header class="header">
+            <div class="header-top-row">
+                <div class="container">
+                    <div class="header-top-inner">
+                        <!-- Left: Track, Support, Phone -->
+                        <div class="top-left">
+                            <a href="track-order.html" class="top-link">
+                                <i class="fa-solid fa-truck"></i>
+                                <span>Track Order</span>
+                            </a>
+                            <div class="divider-vertical"></div>
+                            <a href="contact.html" class="top-link">
+                                <i class="fa-solid fa-headset"></i>
+                                <span>Support</span>
+                            </a>
+                            <div class="divider-vertical"></div>
+                            <a href="tel:+01882827777" class="top-link">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>+01 (88) 282 7777</span>
+                            </a>
+                        </div>
+                        <!-- Right: Search, Wishlist, Cart, Account, Language, Currency -->
+                        <div class="top-right">
+                            <!-- Search -->
+                            <div class="search-wrapper">
+                                <div class="search-box" id="searchBox">
+                                    <i class="fa-solid fa-search search-icon" id="searchIcon"></i>
+                                    <input type="text" class="search-input" id="searchInput"
+                                        placeholder="Search products...">
+                                    <button class="search-clear-btn" id="searchClearBtn" title="Clear search">
+                                        <i class="fa-solid fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- Wishlist -->
+                            <a href="wishlist.html" class="action-btn" title="Wishlist">
+                                <i class="fa-solid fa-heart"></i>
+                                <span class="badge-count">3</span>
+                            </a>
+                            <!-- Cart -->
+                            <a href="cart.html" class="action-btn" title="Shopping Cart">
+                                <i class="fa-solid fa-shopping-bag"></i>
+                                <span class="badge-count">5</span>
+                            </a>
+                            <!-- Account -->
+                            <a href="dashboard.html" class="action-btn" title="My Account">
+                                <i class="fa-solid fa-user"></i>
+                            </a>
+                            <div class="divider-vertical"></div>
+                            <!-- Language -->
+                            <div class="nav-item dropdown">
+                                <button class="top-select-btn dropdown-toggle" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    <i class="fa-solid fa-globe"></i>
+                                    <span>English</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end top-select-dropdown">
+                                    <li>
+                                        <a class="dropdown-item active" href="index.html">
+                                            <span class="lang-flag">🇺🇸</span>English
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇫🇷</span>Français
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇩🇪</span>Deutsch
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇪🇸</span>Español
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇮🇳</span> हिन्दी
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇦🇪</span>العربية
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- Currency -->
+                            <div class="nav-item dropdown">
+                                <button class="top-select-btn dropdown-toggle" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    <i class="fa-solid fa-coins"></i>
+                                    <span>USD</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end top-select-dropdown">
+                                    <li>
+                                        <a class="dropdown-item active" href="index.html">
+                                            <span class="currency-symbol">$</span>
+                                            USD – US Dollar
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">€</span> EUR – Euro
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">£</span> GBP – British Pound
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">₹</span> INR – Indian Rupee
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">¥</span> JPY – Japanese Yen
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">د.إ</span> AED – UAE Dirham
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Menu -->
+            <div class="navbar-main-row">
+                <div class="container">
+                    <div class="navbar-inner">
+                        <!-- Logo -->
+                        <a href="index.html" class="brand-logo">
+                            <img loading="lazy" decoding="async" src="assets/images/logo.png" alt="Vastraa Logo">
+                        </a>
+                        <!-- Desktop Menu -->
+                        <nav class="nav-menu-desktop d-none d-lg-flex">
+                            <ul class="navbar-menu">
+                                <li class="nav-item dropdown active">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Home
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="index.html">
+                                                <i class="fa-solid fa-home"></i>
+                                                Home
+                                            </a>
+                                        </li>
+                                        
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="about.html" class="nav-link">About Us</a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="shop.html">
+                                                <i class="fa-solid fa-store"></i>
+                                                Shop List
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="shop-detail.html">
+                                                <i class="fa-solid fa-bag-shopping"></i>
+                                                Shop Details
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="wishlist.html">
+                                                <i class="fa-solid fa-heart"></i>
+                                                Wishlist
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="cart.html">
+                                                <i class="fa-solid fa-cart-shopping"></i>
+                                                Shopping Cart
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="checkout.html">
+                                                <i class="fa-solid fa-credit-card"></i>
+                                                Checkout
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="order-confirmation.html">
+                                                <i class="fa-solid fa-circle-check"></i>
+                                                Order Confirmation
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <!-- PAGES -->
+                                <li class="nav-item dropdown">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Pages
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="testimonials.html">
+                                                <i class="fa-solid fa-comments"></i>
+                                                Testimonials
+                                            </a>
+                                        </li>
+                                        
+                                        <li>
+                                            <a class="dropdown-item" href="terms-conditions.html">
+                                                <i class="fa-solid fa-file-contract"></i>
+                                                Terms &amp; Conditions
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="privacy-policy.html">
+                                                <i class="fa-solid fa-lock"></i>
+                                                Privacy Policy
+                                            </a>
+                                        </li>
+                                        
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+                                        <!-- ACCOUNT PAGES -->
+                                        <li>
+                                            <a class="dropdown-item" href="login.html">
+                                                <i class="fa-solid fa-right-to-bracket"></i>
+                                                Login
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="register.html">
+                                                <i class="fa-solid fa-user-plus"></i>
+                                                Register
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="forgot-password.html">
+                                                <i class="fa-solid fa-key"></i>
+                                                Forgot Password
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="reset-password.html">
+                                                <i class="fa-solid fa-unlock-keyhole"></i>
+                                                Reset Password
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="otp-verification.html">
+                                                <i class="fa-solid fa-shield-halved"></i>
+                                                OTP Verification
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="dashboard.html">
+                                                <i class="fa-solid fa-gauge"></i>
+                                                Dashboard
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <!-- BLOG -->
+                                <li class="nav-item dropdown">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Blog
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="blog.html">
+                                                <i class="fa-solid fa-newspaper"></i>
+                                                Blog List
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="blog-detail.html">
+                                                <i class="fa-solid fa-file-lines"></i>
+                                                Blog Details
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <!-- CONTACT -->
+                                <li class="nav-item">
+                                    <a href="contact.html" class="nav-link">Contact</a>
+                                </li>
+                            </ul>
+                        </nav>
+                        <!-- Mobile Toggle -->
+                        <button class="navbar-toggler d-lg-none ms-auto" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#mobileMenu">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Mobile Collapse Menu -->
+            <div class="collapse" id="mobileMenu">
+                <div class="mobile-menu-wrap">
+                    <!-- Mobile Search -->
+                    <div class="search-wrapper mb-3">
+                        <div class="search-box">
+                            <i class="fa-solid fa-search search-icon"></i>
+                            <input type="text" class="search-input" placeholder="Search products..."
+                                aria-label="Search products">
+                        </div>
+                    </div>
+                    <!-- Mobile Nav Links -->
+                    <ul class="mobile-nav-menu">
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link active" data-bs-toggle="collapse"
+                                data-bs-target="#mobileHome">
+                                Home
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileHome">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="index.html">
+                                            <i class="fa-solid fa-home"></i>
+                                            Home
+                                        </a>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                About Us
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobileShop">
+                                Shop
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileShop">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="shop.html">
+                                            <i class="fa-solid fa-store"></i>
+                                            Shop List
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="shop-detail.html">
+                                            <i class="fa-solid fa-bag-shopping"></i>
+                                            Shop Details
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="wishlist.html">
+                                            <i class="fa-solid fa-heart"></i>
+                                            Wishlist
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="cart.html">
+                                            <i class="fa-solid fa-cart-shopping"></i>
+                                            Shopping Cart
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="checkout.html">
+                                            <i class="fa-solid fa-credit-card"></i>
+                                            Checkout
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="order-confirmation.html">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                            Order Confirmation
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobilePages">
+                                Pages
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobilePages">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="testimonials.html">
+                                            <i class="fa-solid fa-comments"></i>
+                                            Testimonials
+                                        </a>
+                                    </li>
+                                    
+                                    <li>
+                                        <a href="terms-conditions.html">
+                                            <i class="fa-solid fa-file-contract"></i>
+                                            Terms &amp; Conditions
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="privacy-policy.html">
+                                            <i class="fa-solid fa-lock"></i>
+                                            Privacy Policy
+                                        </a>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobileBlog">
+                                Blog
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileBlog">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="blog.html">
+                                            <i class="fa-solid fa-newspaper"></i>
+                                            Blog List
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="blog-detail.html">
+                                            <i class="fa-solid fa-file-lines"></i>
+                                            Blog Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">
+                                Contact
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobileAccount">
+                                My Account
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileAccount">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="login.html">
+                                            <i class="fa-solid fa-right-to-bracket"></i>
+                                            Login
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="register.html">
+                                            <i class="fa-solid fa-user-plus"></i>
+                                            Register
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="forgot-password.html">
+                                            <i class="fa-solid fa-key"></i>
+                                            Forgot Password
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="reset-password.html">
+                                            <i class="fa-solid fa-unlock-keyhole"></i>
+                                            Reset Password
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="otp-verification.html">
+                                            <i class="fa-solid fa-shield-halved"></i>
+                                            OTP Verification
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="dashboard.html">
+                                            <i class="fa-solid fa-gauge"></i>
+                                            Dashboard
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+        <!-- Breadcrumb Section -->
+        <div class="breadcrumb-section-premium">
+            <div class="container">
+                <div class="bc-grid">
+                    <div class="bc-content" data-aos="fade-right">
+                        <span class="eyebrow">Luxury Awaits</span>
+                        <h1 class="page-title">Register</h1>
+                        <p class="bc-subtitle">Curated excellence for the modern connoisseur.</p>
+                    </div>
+                    <div class="bc-nav-box" data-aos="fade-left">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb-list-premium">
+                                <li class="bc-item"><a href="index.html">Home</a></li>
+                                <li class="bc-item active" aria-current="page">Register</li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--- Register Section -->
+        <section class="auth-page-section">
+            <div class="container">
+                <div class="auth-wrapper mx-auto max-width-600">
+                    <div class="auth-card p-5 border rounded bg-white shadow-sm">
+                        <div class="text-center mb-4" data-aos="fade-down">
+                            <span class="eyebrow">Join the Elite</span>
+                            <h2 class="section-title mt-2">Create <span class="text-highlight">Account</span></h2>
+                            <p class="small text-muted">Join the Vastraa community for early access to signature
+                                collections and bespoke services.</p>
+                        </div>
+                        <form action="#" class="auth-form" data-aos="fade-up" data-aos-delay="100">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="input-group-custom">
+                                        <i class="fa-solid fa-user"></i>
+                                        <input type="text" placeholder="First Name*" aria-label="First Name">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="input-group-custom">
+                                        <i class="fa-solid fa-user"></i>
+                                        <input type="text" placeholder="Last Name*" aria-label="Last Name">
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="input-group-custom">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <input type="email" placeholder="Email Address*" aria-label="Email Address">
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="input-group-custom">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <input type="tel" placeholder="Phone Number" aria-label="Phone Number">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="input-group-custom">
+                                        <i class="fa-solid fa-lock"></i>
+                                        <input type="password" placeholder="Password*" aria-label="Password">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="input-group-custom">
+                                        <i class="fa-solid fa-lock"></i>
+                                        <input type="password" placeholder="Confirm Password*" aria-label="Confirm Password">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-4 mb-4">
+                                <label class="custom-check">
+                                    I agree to the <a href="terms-conditions.html" class="text-highlight fw-bold">Terms
+                                        &amp; Conditions</a> and <a href="privacy-policy.html"
+                                        class="text-highlight fw-bold">Privacy Policy</a>.
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </div>
+                            <button type="submit" class="btn-primary theme-btn2 hover-white w-100 mb-4">
+                                Register Now
+                            </button>
+                            <div class="auth-divider text-center mb-4">
+                                <span>Or register with</span>
+                            </div>
+                            <div class="social-auth-links d-flex gap-2">
+                                <a href="#" class="btn-primary border-btn2 w-100 py-3">
+                                    <i class="fa-brands fa-google me-2"></i> Google
+                                </a>
+                                <a href="#" class="btn-primary border-btn2 w-100 py-3">
+                                    <i class="fa-brands fa-apple me-2"></i> Apple
+                                </a>
+                            </div>
+                        </form>
+                        <div class="text-center mt-5 pt-3 border-top" data-aos="fade-up" data-aos-delay="200">
+                            <p class="small mb-0">Already have an account? <a href="login.html"
+                                    class="text-highlight fw-bold">Sign In</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Footer Section -->
+        <footer class="footer-section">
+            <div class="container">
+                <div class="footer-main-content">
+                    <div class="footer-grid">
+                        <div class="footer-col footer-col-brand" data-aos="fade-up">
+                            <a href="index.html" class="footer-brand-logo">
+                                <img loading="lazy" decoding="async" src="assets/images/logo-white.png" alt="Vastraa">
+                            </a>
+                            <p class="footer-brand-desc">
+                                Redefining modern luxury through curated fashion. Vastraa combines timeless silhouettes
+                                with premium craftsmanship for the discerning individual.
+                            </p>
+                            <div class="footer-social-links">
+                                <a href="javascript:void(0)" class="social-icon-link" title="Facebook">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="social-icon-link" title="Instagram">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="social-icon-link" title="Twitter">
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="social-icon-link" title="Pinterest">
+                                    <i class="fa-brands fa-pinterest-p"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                            <h3 class="footer-col-title">Quick Links</h3>
+                            <ul class="footer-col-list">
+                                <li><a href="about.html">About us</a></li>
+                                <li><a href="dashboard.html">My account</a></li>
+                                <li><a href="shop.html">Shop</a></li>
+                                <li><a href="blog.html">Blog</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                            <h4 class="footer-col-title">Customer Care</h4>
+                            <ul class="footer-col-list">
+                                <li><a href="track-order.html">Track Your Order</a></li>
+                                <li><a href="shipping-policy.html">Shipping &amp; Delivery</a></li>
+                                <li><a href="return-policy.html">Returns &amp; Exchanges</a></li>
+                                <li><a href="contact.html">Help Center</a></li>
+                                <li><a href="faq.html">FAQ</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                            <h5 class="footer-col-title">Contact Us</h5>
+                            <div class="footer-contact-info">
+                                <div class="footer-contact-item">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>Beverley Rd Brooklyn,<br>New York 11226, USA.</span>
+                                </div>
+                                <div class="footer-contact-item">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <a href="tel:+1882827777">+01 (88) 282 7777</a>
+                                </div>
+                                <div class="footer-contact-item">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <a href="mailto:info@vastraa.com">info@vastraa.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-bottom-inner">
+                        <div class="footer-copyright">
+                            <p>© 2026 <span class="text-white">Jobayer</span>. All Rights Reserved.</p>
+                        </div>
+                        <div class="footer-payment-methods">
+                            <img loading="lazy" decoding="async" src="assets/images/payment-methods.png" alt="Payment Methods" class="payment-img">
+                        </div>
+                        <ul class="footer-legal-links">
+                            <li><a href="privacy-policy.html">Privacy</a></li>
+                            <li><a href="terms-conditions.html">Terms</a></li>
+                            <li><a href="privacy-policy.html">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!-- Back to top -->
+    <div class="back-to-top" id="backToTop">
+        <svg class="progress-circle" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+    <!-- Scripts -->
+    <script src="assets/js/bootstrap.bundle.min.html" defer></script>
+    <script src="assets/js/aos.js" defer></script>
+    <script src="assets/js/gsap.min.js" defer></script>
+    <script src="assets/js/fancybox.umd.js" defer></script>
+    <script src="assets/js/swiper-bundle.min.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+
+</html>

@@ -1,0 +1,2022 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <meta name="description"
+        content="Vastraa – Fashion eCommerce HTML Template. Discover timeless elegance with our curated collection of luxury fashion and accessories.">
+    <meta name="keywords" content="fashion, luxury, ecommerce, clothing, accessories, jewelry">
+    <title>Fashion eCommerce</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/aos.css">
+    <link rel="stylesheet" href="assets/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/fancybox.css">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+    <div class="overflow-wrapper">
+        <div id="vastraa-loader" class="vastraa-loader">
+            <div class="loader-content">
+                <div class="loader-logo">
+                    <img loading="lazy" decoding="async" src="assets/images/logo.png" alt="Vastraa Loader">
+                </div>
+                <div class="loader-progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <span class="loader-text">Loading Excellence</span>
+            </div>
+        </div>
+        <!-- Announcement Bar -->
+        <div class="announcement-bar-wrap">
+            <div class="announcement-bar-track">
+                <div class="announcement-bar-item">Exclusive Member Benefits</div>
+                <div class="announcement-bar-item">Free Premium Shipping on Orders Above $500</div>
+                <div class="announcement-bar-item">VIP Rewards Program Now Active</div>
+                <div class="announcement-bar-item">Exclusive Member Benefits</div>
+                <div class="announcement-bar-item">Free Premium Shipping on Orders Above $500</div>
+                <div class="announcement-bar-item">VIP Rewards Program Now Active</div>
+            </div>
+        </div>
+        <!-- Header -->
+        <header class="header">
+            <div class="header-top-row">
+                <div class="container">
+                    <div class="header-top-inner">
+                        <!-- Left: Track, Support, Phone -->
+                        <div class="top-left">
+                            <a href="track-order.html" class="top-link">
+                                <i class="fa-solid fa-truck"></i>
+                                <span>Track Order</span>
+                            </a>
+                            <div class="divider-vertical"></div>
+                            <a href="contact.html" class="top-link">
+                                <i class="fa-solid fa-headset"></i>
+                                <span>Support</span>
+                            </a>
+                            <div class="divider-vertical"></div>
+                            <a href="tel:+01882827777" class="top-link">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>+01 (88) 282 7777</span>
+                            </a>
+                        </div>
+                        <!-- Right: Search, Wishlist, Cart, Account, Language, Currency -->
+                        <div class="top-right">
+                            <!-- Search -->
+                            <div class="search-wrapper">
+                                <div class="search-box" id="searchBox">
+                                    <i class="fa-solid fa-search search-icon" id="searchIcon"></i>
+                                    <input type="text" class="search-input" id="searchInput"
+                                        placeholder="Search products...">
+                                    <button class="search-clear-btn" id="searchClearBtn" title="Clear search">
+                                        <i class="fa-solid fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- Wishlist -->
+                            <a href="wishlist.html" class="action-btn" title="Wishlist">
+                                <i class="fa-solid fa-heart"></i>
+                                <span class="badge-count">3</span>
+                            </a>
+                            <!-- Cart -->
+                            <a href="cart.html" class="action-btn" title="Shopping Cart">
+                                <i class="fa-solid fa-shopping-bag"></i>
+                                <span class="badge-count">5</span>
+                            </a>
+                            <!-- Account -->
+                            <a href="dashboard.html" class="action-btn" title="My Account">
+                                <i class="fa-solid fa-user"></i>
+                            </a>
+                            <div class="divider-vertical"></div>
+                            <!-- Language -->
+                            <div class="nav-item dropdown">
+                                <button class="top-select-btn dropdown-toggle" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    <i class="fa-solid fa-globe"></i>
+                                    <span>English</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end top-select-dropdown">
+                                    <li>
+                                        <a class="dropdown-item active" href="index.html">
+                                            <span class="lang-flag">🇺🇸</span>English
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇫🇷</span>Français
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇩🇪</span>Deutsch
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇪🇸</span>Español
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇮🇳</span> हिन्दी
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="lang-flag">🇦🇪</span>العربية
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- Currency -->
+                            <div class="nav-item dropdown">
+                                <button class="top-select-btn dropdown-toggle" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    <i class="fa-solid fa-coins"></i>
+                                    <span>USD</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end top-select-dropdown">
+                                    <li>
+                                        <a class="dropdown-item active" href="index.html">
+                                            <span class="currency-symbol">$</span>
+                                            USD – US Dollar
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">€</span> EUR – Euro
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">£</span> GBP – British Pound
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">₹</span> INR – Indian Rupee
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">¥</span> JPY – Japanese Yen
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html">
+                                            <span class="currency-symbol">د.إ</span> AED – UAE Dirham
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Menu -->
+            <div class="navbar-main-row">
+                <div class="container">
+                    <div class="navbar-inner">
+                        <!-- Logo -->
+                        <a href="index.html" class="brand-logo">
+                            <img loading="lazy" decoding="async" src="assets/images/logo.png" alt="Vastraa Logo">
+                        </a>
+                        <!-- Desktop Menu -->
+                        <nav class="nav-menu-desktop d-none d-lg-flex">
+                            <ul class="navbar-menu">
+                                <li class="nav-item dropdown active">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Home
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="index.html">
+                                                <i class="fa-solid fa-home"></i>
+                                                Home
+                                            </a>
+                                        </li>
+                                        
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="about.html" class="nav-link">About Us</a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="shop.html">
+                                                <i class="fa-solid fa-store"></i>
+                                                Shop List
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="shop-detail.html">
+                                                <i class="fa-solid fa-bag-shopping"></i>
+                                                Shop Details
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="wishlist.html">
+                                                <i class="fa-solid fa-heart"></i>
+                                                Wishlist
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="cart.html">
+                                                <i class="fa-solid fa-cart-shopping"></i>
+                                                Shopping Cart
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="checkout.html">
+                                                <i class="fa-solid fa-credit-card"></i>
+                                                Checkout
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="order-confirmation.html">
+                                                <i class="fa-solid fa-circle-check"></i>
+                                                Order Confirmation
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <!-- PAGES -->
+                                <li class="nav-item dropdown">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Pages
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="testimonials.html">
+                                                <i class="fa-solid fa-comments"></i>
+                                                Testimonials
+                                            </a>
+                                        </li>
+                                        
+                                        <li>
+                                            <a class="dropdown-item" href="terms-conditions.html">
+                                                <i class="fa-solid fa-file-contract"></i>
+                                                Terms &amp; Conditions
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="privacy-policy.html">
+                                                <i class="fa-solid fa-lock"></i>
+                                                Privacy Policy
+                                            </a>
+                                        </li>
+                                        
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+                                        <!-- ACCOUNT PAGES -->
+                                        <li>
+                                            <a class="dropdown-item" href="login.html">
+                                                <i class="fa-solid fa-right-to-bracket"></i>
+                                                Login
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="register.html">
+                                                <i class="fa-solid fa-user-plus"></i>
+                                                Register
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="forgot-password.html">
+                                                <i class="fa-solid fa-key"></i>
+                                                Forgot Password
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="reset-password.html">
+                                                <i class="fa-solid fa-unlock-keyhole"></i>
+                                                Reset Password
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="otp-verification.html">
+                                                <i class="fa-solid fa-shield-halved"></i>
+                                                OTP Verification
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="dashboard.html">
+                                                <i class="fa-solid fa-gauge"></i>
+                                                Dashboard
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <!-- BLOG -->
+                                <li class="nav-item dropdown">
+                                    <a href="javascript:void(0)" class="nav-link dropdown-toggle"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Blog
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="blog.html">
+                                                <i class="fa-solid fa-newspaper"></i>
+                                                Blog List
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item" href="blog-detail.html">
+                                                <i class="fa-solid fa-file-lines"></i>
+                                                Blog Details
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <!-- CONTACT -->
+                                <li class="nav-item">
+                                    <a href="contact.html" class="nav-link">Contact</a>
+                                </li>
+                            </ul>
+                        </nav>
+                        <!-- Mobile Toggle -->
+                        <button class="navbar-toggler d-lg-none ms-auto" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#mobileMenu">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Mobile Collapse Menu -->
+            <div class="collapse" id="mobileMenu">
+                <div class="mobile-menu-wrap">
+                    <!-- Mobile Search -->
+                    <div class="search-wrapper mb-3">
+                        <div class="search-box">
+                            <i class="fa-solid fa-search search-icon"></i>
+                            <input type="text" class="search-input" placeholder="Search products..."
+                                aria-label="Search products">
+                        </div>
+                    </div>
+                    <!-- Mobile Nav Links -->
+                    <ul class="mobile-nav-menu">
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link active" data-bs-toggle="collapse"
+                                data-bs-target="#mobileHome">
+                                Home
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileHome">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="index.html">
+                                            <i class="fa-solid fa-home"></i>
+                                            Home
+                                        </a>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                About Us
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobileShop">
+                                Shop
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileShop">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="shop.html">
+                                            <i class="fa-solid fa-store"></i>
+                                            Shop List
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="shop-detail.html">
+                                            <i class="fa-solid fa-bag-shopping"></i>
+                                            Shop Details
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="wishlist.html">
+                                            <i class="fa-solid fa-heart"></i>
+                                            Wishlist
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="cart.html">
+                                            <i class="fa-solid fa-cart-shopping"></i>
+                                            Shopping Cart
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="checkout.html">
+                                            <i class="fa-solid fa-credit-card"></i>
+                                            Checkout
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="order-confirmation.html">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                            Order Confirmation
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobilePages">
+                                Pages
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobilePages">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="testimonials.html">
+                                            <i class="fa-solid fa-comments"></i>
+                                            Testimonials
+                                        </a>
+                                    </li>
+                                    
+                                    <li>
+                                        <a href="terms-conditions.html">
+                                            <i class="fa-solid fa-file-contract"></i>
+                                            Terms &amp; Conditions
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="privacy-policy.html">
+                                            <i class="fa-solid fa-lock"></i>
+                                            Privacy Policy
+                                        </a>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobileBlog">
+                                Blog
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileBlog">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="blog.html">
+                                            <i class="fa-solid fa-newspaper"></i>
+                                            Blog List
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="blog-detail.html">
+                                            <i class="fa-solid fa-file-lines"></i>
+                                            Blog Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">
+                                Contact
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="javascript:void(0)" class="nav-link" data-bs-toggle="collapse"
+                                data-bs-target="#mobileAccount">
+                                My Account
+                                <i class="fa-solid fa-chevron-down ms-1 collapse-icon"></i>
+                            </a>
+                            <div class="collapse" id="mobileAccount">
+                                <ul class="mobile-sub-menu">
+                                    <li>
+                                        <a href="login.html">
+                                            <i class="fa-solid fa-right-to-bracket"></i>
+                                            Login
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="register.html">
+                                            <i class="fa-solid fa-user-plus"></i>
+                                            Register
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="forgot-password.html">
+                                            <i class="fa-solid fa-key"></i>
+                                            Forgot Password
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="reset-password.html">
+                                            <i class="fa-solid fa-unlock-keyhole"></i>
+                                            Reset Password
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="otp-verification.html">
+                                            <i class="fa-solid fa-shield-halved"></i>
+                                            OTP Verification
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="dashboard.html">
+                                            <i class="fa-solid fa-gauge"></i>
+                                            Dashboard
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+        <!-- SLIDER SECTION -->
+        <section class="slider-section">
+            <div class="slider-progress"></div>
+            <div class="swiper hero-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide slide-watch">
+                        <div class="slide-background" aria-hidden="true"></div>
+                        <div class="slide-content">
+                            <div class="content-left">
+                                <div class="eyebrow">Exclusive Collection</div>
+                                <h1 class="content-title">
+                                    Timeless<br><span class="text-highlight">Elegance</span>
+                                </h1>
+                                <p class="content-description">
+                                    New-season luxury essentials with modern silhouettes, elevated textures, and a
+                                    polished finish designed for premium everyday styling.
+                                </p>
+                                <div class="content-cta">
+                                    <a href="shop.html" class="btn-primary theme-btn2 hover-white">Shop Collection</a>
+                                    <a href="shop.html" class="btn-link-minimal">Explore Lookbook</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide slide-handbag">
+                        <div class="slide-background" aria-hidden="true"></div>
+                        <div class="slide-content">
+                            <div class="content-left">
+                                <div class="eyebrow">New Arrivals</div>
+                                <h2 class="content-title">
+                                    Signature<br><span class="text-highlight">Statements</span>
+                                </h2>
+                                <p class="content-description">
+                                    Curated pieces for a confident wardrobe. Every detail is crafted to feel
+                                    intentional, contemporary, and premium without being loud.
+                                </p>
+                                <div class="content-cta">
+                                    <a href="shop.html" class="btn-primary theme-btn2 hover-white">Shop New In</a>
+                                    <a href="shop.html" class="btn-link-minimal">View Editorial</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide slide-perfume">
+                        <div class="slide-background" aria-hidden="true"></div>
+                        <div class="slide-content">
+                            <div class="content-left">
+                                <div class="eyebrow">Limited Edit</div>
+                                <h2 class="content-title">
+                                    Minimal<br><span class="text-highlight">Luxury</span>
+                                </h2>
+                                <p class="content-description">
+                                    A clean visual story made for modern storefronts. Strong branding, rich imagery,
+                                    and conversion-focused call to action in one elegant hero.
+                                </p>
+                                <div class="content-cta">
+                                    <a href="shop.html" class="btn-primary theme-btn2 hover-white">Shop Premium</a>
+                                    <a href="shop.html" class="btn-link-minimal">Discover Story</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+        <!-- CATEGORY SECTION -->
+        <section class="category-section">
+            <div class="category-section-bg" aria-hidden="true"></div>
+            <div class="container">
+                <div class="section-heading" data-aos="fade-up">
+                    <div class="eyebrow">Curated Collections</div>
+                    <h2 class="section-title">Shop By <span class="text-highlight">Category</span></h2>
+                    <p class="section-description">Discover the latest trends with our handpicked luxury selections.</p>
+                </div>
+                <div class="vastraa-bento-grid">
+                    <div class="bento-item bento-large" data-aos="fade-right" data-aos-duration="800"
+                        data-aos-delay="100">
+                        <div class="bento-img-box">
+                            <img decoding="async" src="assets/images/categories/men.png" alt="Men's Collection" loading="lazy">
+                        </div>
+                        <div class="bento-overlay">
+                            <div class="bento-text">
+                                <span class="bento-badge">Trending 2026</span>
+                                <h3 class="bento-title">Men's Collection</h3>
+                                <p class="bento-desc">Premium styles for the modern man</p>
+                                <a href="shop.html" class="bento-cta btn-primary theme-btn2 hover-white">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bento-column">
+                        <div class="bento-item bento-half" data-aos="fade-down" data-aos-duration="800"
+                            data-aos-delay="200">
+                            <div class="bento-img-box">
+                                <img decoding="async" src="assets/images/categories/kids.jpg" alt="Kids Collection" loading="lazy">
+                            </div>
+                            <div class="bento-overlay">
+                                <div class="bento-text">
+                                    <h3 class="bento-title-small">Kids Collection</h3>
+                                    <a href="shop.html" class="bento-link">Explore <i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bento-item bento-half" data-aos="fade-up" data-aos-duration="800"
+                            data-aos-delay="300">
+                            <div class="bento-img-box">
+                                <img decoding="async" src="assets/images/categories/cosmetics.jpg" alt="Cosmetics" loading="lazy">
+                            </div>
+                            <div class="bento-overlay">
+                                <div class="bento-text">
+                                    <h3 class="bento-title-small">Cosmetics</h3>
+                                    <a href="shop.html" class="bento-link">View All <i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bento-item bento-large" data-aos="fade-left" data-aos-duration="800"
+                        data-aos-delay="400">
+                        <div class="bento-img-box">
+                            <img decoding="async" src="assets/images/categories/women.png" alt="Women's Style" loading="lazy">
+                        </div>
+                        <div class="bento-overlay">
+                            <div class="bento-text">
+                                <span class="bento-badge">Winter Elite</span>
+                                <h3 class="bento-title">Women's Style</h3>
+                                <p class="bento-desc">Elegance crafted for every occasion</p>
+                                <a href="shop.html" class="bento-cta btn-primary theme-btn2 hover-white">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="category-view-all" data-aos="fade-up" data-aos-delay="500">
+                    <a href="shop.html" class="btn-primary border-btn2">
+                        <span>View All Categories</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- BEST SELLERS PRODUCTS SECTION -->
+        <section class="best-seller-products-section">
+            <div class="container">
+                <div class="section-heading" data-aos="fade-up">
+                    <div class="eyebrow">Handpicked Selection</div>
+                    <h2 class="section-title">Our <span class="text-highlight">Best Sellers</span></h2>
+                    <p class="section-description">Experience the pinnacle of craftsmanship with our most-loved luxury
+                        essentials.</p>
+                </div>
+                <div class="products-grid-premium">
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="product-media">
+                            <span class="product-tag-new">New</span>
+                            <img loading="lazy" decoding="async" src="assets/images/products/product-1.jpg" alt="Urban Street Hoodie" class="main-img">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View" onclick="openQuickView()">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Add to Wishlist">
+                                    <i class="fa-solid fa-heart"></i>
+                                </button>
+                            </div>
+                            <a href="shop-detail.html"
+                                class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                        </div>
+                        <div class="product-info">
+                            <div class="info-top"><span class="p-cat">Streetwear</span>
+                                <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.9</span></div>
+                            </div>
+                            <h3 class="p-title"><a href="shop-detail.html">Urban Street Hoodie</a></h3>
+                            <div class="p-price-row">
+                                <span class="current-price">$89.00</span>
+                                <span class="old-price">$129.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="product-media">
+                            <span class="product-tag-sale">-20%</span>
+                            <img loading="lazy" decoding="async" src="assets/images/products/product-2.jpg" alt="Silk Evening Dress" class="main-img">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View" onclick="openQuickView()">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Add to Wishlist">
+                                    <i class="fa-solid fa-heart"></i>
+                                </button>
+                            </div>
+                            <a href="shop-detail.html"
+                                class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                        </div>
+                        <div class="product-info">
+                            <div class="info-top"><span class="p-cat">Women's</span>
+                                <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.8</span></div>
+                            </div>
+                            <h3 class="p-title"><a href="shop-detail.html">Silk Evening Dress</a></h3>
+                            <div class="p-price-row">
+                                <span class="current-price">$159.00</span>
+                                <span class="old-price">$199.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="product-media">
+                            <img loading="lazy" decoding="async" src="assets/images/products/product-3.jpg" alt="Leather Tote Bag" class="main-img">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View" onclick="openQuickView()">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Add to Wishlist">
+                                    <i class="fa-solid fa-heart"></i>
+                                </button>
+                            </div>
+                            <a href="shop-detail.html"
+                                class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                        </div>
+                        <div class="product-info">
+                            <div class="info-top"><span class="p-cat">Accessories</span>
+                                <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.7</span></div>
+                            </div>
+                            <h3 class="p-title"><a href="shop-detail.html">Leather Tote Bag</a></h3>
+                            <div class="p-price-row">
+                                <span class="current-price">$219.00</span>
+                                <span class="old-price">$279.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="product-media">
+                            <span class="product-tag-new">New</span>
+                            <img loading="lazy" decoding="async" src="assets/images/products/product-4.png" alt="Gold Chain Necklace" class="main-img">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View" onclick="openQuickView()">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Add to Wishlist">
+                                    <i class="fa-solid fa-heart"></i>
+                                </button>
+                            </div>
+                            <a href="shop-detail.html"
+                                class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                        </div>
+                        <div class="product-info">
+                            <div class="info-top"><span class="p-cat">Jewelry</span>
+                                <div class="p-rating"><i class="fa-solid fa-star"></i><span>5.0</span></div>
+                            </div>
+                            <h3 class="p-title"><a href="shop-detail.html">Gold Chain Necklace</a></h3>
+                            <div class="p-price-row">
+                                <span class="current-price">$349.00</span>
+                                <span class="old-price">$420.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="product-media">
+                            <span class="product-tag-sale">-30%</span>
+                            <img loading="lazy" decoding="async" src="assets/images/products/product-5.jpg" alt="Classic Wool Coat" class="main-img">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View" onclick="openQuickView()">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Add to Wishlist">
+                                    <i class="fa-solid fa-heart"></i>
+                                </button>
+                            </div>
+                            <a href="shop-detail.html"
+                                class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                        </div>
+                        <div class="product-info">
+                            <div class="info-top"><span class="p-cat">Outerwear</span>
+                                <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.6</span></div>
+                            </div>
+                            <h3 class="p-title"><a href="shop-detail.html">Classic Wool Coat</a></h3>
+                            <div class="p-price-row">
+                                <span class="current-price">$279.00</span>
+                                <span class="old-price">$399.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="product-media">
+                            <img loading="lazy" decoding="async" src="assets/images/products/product-6.jpg" alt="Suede Chelsea Boots" class="main-img">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View" onclick="openQuickView()">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Add to Wishlist">
+                                    <i class="fa-solid fa-heart"></i>
+                                </button>
+                            </div>
+                            <a href="shop-detail.html"
+                                class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                        </div>
+                        <div class="product-info">
+                            <div class="info-top"><span class="p-cat">Footwear</span>
+                                <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.8</span></div>
+                            </div>
+                            <h3 class="p-title"><a href="shop-detail.html">Suede Chelsea Boots</a></h3>
+                            <div class="p-price-row">
+                                <span class="current-price">$189.00</span>
+                                <span class="old-price">$240.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="product-media">
+                            <span class="product-tag-new">New</span>
+                            <img loading="lazy" decoding="async" src="assets/images/products/product-7.jpg" alt="Cashmere Scarf" class="main-img">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View" onclick="openQuickView()">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Add to Wishlist">
+                                    <i class="fa-solid fa-heart"></i>
+                                </button>
+                            </div>
+                            <a href="shop-detail.html"
+                                class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                        </div>
+                        <div class="product-info">
+                            <div class="info-top"><span class="p-cat">Accessories</span>
+                                <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.9</span></div>
+                            </div>
+                            <h3 class="p-title"><a href="shop-detail.html">Cashmere Scarf</a></h3>
+                            <div class="p-price-row">
+                                <span class="current-price">$119.00</span>
+                                <span class="old-price">$149.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="product-media">
+                            <span class="product-tag-sale">-15%</span>
+                            <img loading="lazy" decoding="async" src="assets/images/products/product-8.jpg" alt="Slim Fit Blazer" class="main-img">
+                            <div class="product-actions">
+                                <button class="action-btn" title="Quick View" onclick="openQuickView()">
+                                    <i class="fa-solid fa-eye"></i>
+                                </button>
+                                <button class="action-btn" title="Add to Wishlist">
+                                    <i class="fa-solid fa-heart"></i>
+                                </button>
+                            </div>
+                            <a href="shop-detail.html"
+                                class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                        </div>
+                        <div class="product-info">
+                            <div class="info-top"><span class="p-cat">Women's</span>
+                                <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.7</span></div>
+                            </div>
+                            <h3 class="p-title"><a href="shop-detail.html">Slim Fit Blazer</a></h3>
+                            <div class="p-price-row">
+                                <span class="current-price">$255.00</span>
+                                <span class="old-price">$300.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="best-seller-view-all" data-aos="fade-up">
+                    <a class="btn-primary border-btn2" href="shop.html">
+                        <span>Explore All Products</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- PROMO BANNER SECTION -->
+        <section class="promo-banner-section">
+            <div class="container">
+                <div class="promo-wrapper">
+                    <div class="promo-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="promo-img">
+                            <img loading="lazy" decoding="async" src="assets/images/promo/promo-1.jpg" alt="Men's Collection">
+                        </div>
+                        <div class="promo-content">
+                            <span class="promo-eyebrow">Pick Your Items</span>
+                            <h3 class="promo-title">Up to <span class="text-highlight">25% Off</span> Order Now</h3>
+                            <a href="shop.html" class="btn-link-premium">
+                                <span>Shop Now</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="promo-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="promo-img">
+                            <img loading="lazy" decoding="async" src="assets/images/promo/promo-2.jpg" alt="Special Offer">
+                        </div>
+                        <div class="promo-content">
+                            <span class="promo-eyebrow">Special Offer</span>
+                            <h3 class="promo-title">Up to <span class="text-highlight">35% Off</span> Order Now</h3>
+                            <a href="shop.html" class="btn-link-premium">
+                                <span>Discover Now</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- TABBED PRODUCTS SECTION -->
+        <section class="tabbed-products-section">
+            <div class="container">
+                <div class="section-heading" data-aos="fade-up">
+                    <div class="eyebrow">Discover More</div>
+                    <h2 class="section-title">New <span class="text-highlight">Products</span></h2>
+
+                    <ul class="nav nav-tabs product-tabs justify-content-center border-0" id="productTab"
+                        role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="featured-tab" data-bs-toggle="tab"
+                                data-bs-target="#featured" type="button" role="tab">Featured</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="trending-tab" data-bs-toggle="tab" data-bs-target="#trending"
+                                type="button" role="tab">Trending</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="newarrival-tab" data-bs-toggle="tab"
+                                data-bs-target="#newarrival" type="button" role="tab">New Arrival</button>
+                        </li>
+                    </ul>
+                </div>
+                <div class="tab-content" id="productTabContent">
+                    <div class="tab-pane fade show active" id="featured" role="tabpanel">
+                        <div class="products-grid-premium">
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <span class="product-tag-sale">Sale</span>
+                                    <img loading="lazy" decoding="async" src="assets/images/products/featured/product-1.png" alt="Classic Denim Jacket"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="1">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Jacket</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.8</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Classic Denim Jacket</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$85.00</span>
+                                        <span class="old-price">$120.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <span class="product-tag-new">Hot</span>
+                                    <img loading="lazy" decoding="async" src="assets/images/products/featured/product-2.jpg" alt="Premium Hoodie"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="2">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Hoodie</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.9</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Premium Street Hoodie</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$65.00</span>
+                                        <span class="old-price">$95.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/featured/product-3.png" alt="Casual Sneakers"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="3">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Shoes</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.7</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Urban Casual Sneakers</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$92.00</span>
+                                        <span class="old-price">$130.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/featured/product-4.png" alt="Elegant Handbag"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="4">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Bag</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.5</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Elegant Leather Handbag</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$110.00</span>
+                                        <span class="old-price">$150.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/featured/product-5.png" alt="Slim Fit T-Shirt"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="5">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">T-Shirt</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.4</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Slim Fit Cotton T-Shirt</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$35.00</span>
+                                        <span class="old-price">$55.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <span class="product-tag-new">Limited</span>
+                                    <img loading="lazy" decoding="async" src="assets/images/products/featured/product-6.png" alt="Cargo Pants"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="6">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Pants</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.6</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Relaxed Cargo Pants</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$58.00</span>
+                                        <span class="old-price">$80.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/featured/product-7.png" alt="Summer Dress"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="7">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Dress</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.9</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Floral Summer Dress</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$72.00</span>
+                                        <span class="old-price">$99.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <span class="product-tag-sale">Sale</span>
+                                    <img loading="lazy" decoding="async" src="assets/images/products/featured/product-8.png" alt="Luxury Watch"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="8">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Watch</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.8</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Luxury Analog Watch</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$140.00</span>
+                                        <span class="old-price">$190.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="trending" role="tabpanel">
+                        <div class="products-grid-premium">
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <span class="product-tag-sale">New</span>
+                                    <img loading="lazy" decoding="async" src="assets/images/products/trending/product-1.png"
+                                        alt="Printed Oversized Shirt" class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="9">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Shirt</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.7</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Printed Oversized Shirt</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$48.00</span>
+                                        <span class="old-price">$70.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <span class="product-tag-new">Trending</span>
+                                    <img loading="lazy" decoding="async" src="assets/images/products/trending/product-2.png" alt="Leather Chelsea Boots"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="10">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Boots</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.9</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Leather Chelsea Boots</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$125.00</span>
+                                        <span class="old-price">$170.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/trending/product-3.png" alt="Minimalist Backpack"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="11">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Bag</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.6</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Minimalist Travel Backpack</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$68.00</span>
+                                        <span class="old-price">$98.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/trending/product-4.png" alt="Knitted Sweater"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="12">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Sweater</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.8</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Soft Knitted Sweater</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$59.00</span>
+                                        <span class="old-price">$84.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/trending/product-5.png" alt="Athletic Joggers"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="13">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Joggers</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.5</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Athletic Slim Joggers</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$52.00</span>
+                                        <span class="old-price">$76.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <span class="product-tag-new">Best</span>
+                                    <img loading="lazy" decoding="async" src="assets/images/products/trending/product-6.png" alt="Designer Sunglasses"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="14">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Accessories</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.9</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Designer UV Sunglasses</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$44.00</span>
+                                        <span class="old-price">$66.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/trending/product-7.png" alt="Casual Polo T-Shirt"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="15">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">T-Shirt</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.7</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Casual Polo T-Shirt</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$38.00</span>
+                                        <span class="old-price">$54.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/trending/product-8.png" alt="Luxury Heels"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="16">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <button class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to
+                                        Cart</button>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Heels</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.8</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Luxury Party Heels</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$132.00</span>
+                                        <span class="old-price">$185.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="newarrival" role="tabpanel">
+                        <div class="products-grid-premium">
+                            <div class="product-card" data-aos="fade-up" data-aos-delay="0">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/newarrival/product-1.png" alt="Vintage Denim Jeans"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="17">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <a href="cart.html"
+                                        class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Jeans</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.7</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Vintage Slim Denim Jeans</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$74.00</span>
+                                        <span class="old-price">$105.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card" data-aos="fade-up" data-aos-delay="80">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/newarrival/product-2.jpg" alt="Crop Hoodie"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="18">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <a href="cart.html"
+                                        class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Hoodie</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.9</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Pastel Crop Hoodie</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$62.00</span>
+                                        <span class="old-price">$88.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card" data-aos="fade-up" data-aos-delay="160">
+                                <div class="product-media">
+                                    <span class="product-tag-new">New</span>
+                                    <img loading="lazy" decoding="async" src="assets/images/products/newarrival/product-3.png" alt="Running Shoes"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="19">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <a href="cart.html"
+                                        class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Shoes</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.8</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Lightweight Running Shoes</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$98.00</span>
+                                        <span class="old-price">$145.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card" data-aos="fade-up" data-aos-delay="240">
+                                <div class="product-media">
+                                    <span class="product-tag-sale">Exclusive</span>
+                                    <img loading="lazy" decoding="async" src="assets/images/products/newarrival/product-4.png" alt="Leather Wallet"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="20">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <a href="cart.html"
+                                        class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Accessories</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.6</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Premium Leather Wallet</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$42.00</span>
+                                        <span class="old-price">$60.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card" data-aos="fade-up" data-aos-delay="0">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/newarrival/product-5.jpg" alt="Printed Maxi Dress"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="21">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <a href="cart.html"
+                                        class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Dress</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.8</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Boho Printed Maxi Dress</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$81.00</span>
+                                        <span class="old-price">$120.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card" data-aos="fade-up" data-aos-delay="80">
+                                <div class="product-media">
+                                    <span class="product-tag-new">Limited</span>
+                                    <img loading="lazy" decoding="async" src="assets/images/products/newarrival/product-6.png"
+                                        alt="Winter Puffer Jacket" class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="22">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <a href="cart.html"
+                                        class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Jacket</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.9</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Winter Puffer Jacket</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$145.00</span>
+                                        <span class="old-price">$210.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card" data-aos="fade-up" data-aos-delay="160">
+                                <div class="product-media">
+                                    <span class="product-tag-new">Best</span>
+                                    <img loading="lazy" decoding="async" src="assets/images/products/newarrival/product-7.png"
+                                        alt="Classic Analog Watch" class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="23">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <a href="cart.html"
+                                        class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Watch</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.7</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Classic Analog Watch</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$119.00</span>
+                                        <span class="old-price">$168.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product-card" data-aos="fade-up" data-aos-delay="240">
+                                <div class="product-media">
+                                    <img loading="lazy" decoding="async" src="assets/images/products/newarrival/product-8.png" alt="Canvas Sneakers"
+                                        class="main-img">
+                                    <div class="product-actions">
+                                        <button class="action-btn" title="Quick View" onclick="openQuickView(this)"
+                                            data-product-id="24">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </button>
+                                        <button class="action-btn" title="Add to Wishlist">
+                                            <i class="fa-solid fa-heart"></i>
+                                        </button>
+                                    </div>
+                                    <a href="cart.html"
+                                        class="btn-primary theme-btn2 hover-black add-to-cart-premium">Add to Cart</a>
+                                </div>
+                                <div class="product-info">
+                                    <div class="info-top">
+                                        <span class="p-cat">Shoes</span>
+                                        <div class="p-rating"><i class="fa-solid fa-star"></i><span>4.5</span></div>
+                                    </div>
+                                    <h3 class="p-title"><a href="shop-detail.html">Classic Canvas Sneakers</a></h3>
+                                    <div class="p-price-row">
+                                        <span class="current-price">$56.00</span>
+                                        <span class="old-price">$82.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Deal of the Day Section -->
+        <section class="deal-section">
+            <div class="container-fluid p-0">
+                <div class="deal-wrapper">
+                    <div class="deal-image-side" data-aos="fade-right">
+                        <img loading="lazy" decoding="async" src="assets/images/deal-bg.jpg" alt="Deal of the Day">
+                        <div class="deal-sale-badge">
+                            <span>SALE</span>
+                            <small>50% OFF</small>
+                        </div>
+                        <div class="hotspot item-1" data-bs-toggle="tooltip" title="Linen Jacket - $45"></div>
+                        <div class="hotspot item-2" data-bs-toggle="tooltip" title="Sunglasses - $15"></div>
+                        <div class="hotspot item-3" data-bs-toggle="tooltip" title="Denim Shorts - $30"></div>
+                    </div>
+                    <div class="deal-content-side" data-aos="fade-left">
+                        <div class="deal-content-inner">
+                            <span class="eyebrow text-white">Deal of the Day</span>
+                            <h2 class="deal-title">Premium <span class="text-highlight">Outfit</span> of the Day</h2>
+                            <p class="deal-desc">This curated look combines a strong statement with the essence of
+                                formal elegance, making it clear to your visitors that style never sleeps.</p>
+                            <div class="countdown-timer">
+                                <div class="timer-item">
+                                    <span id="days">00</span>
+                                    <small>Days</small>
+                                </div>
+                                <div class="timer-item">
+                                    <span id="hours">00</span>
+                                    <small>Hours</small>
+                                </div>
+                                <div class="timer-item">
+                                    <span id="minutes">00</span>
+                                    <small>Minutes</small>
+                                </div>
+                                <div class="timer-item">
+                                    <span id="seconds">00</span>
+                                    <small>Seconds</small>
+                                </div>
+                            </div>
+                            <div class="deal-action">
+                                <a href="shop.html" class="btn-primary theme-btn2 hover-white">Shop Now</a>
+                            </div>
+                        </div>
+                        <div class="deal-dots"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Testimonial Section -->
+        <section class="testimonial-section">
+            <div class="container">
+                <div class="section-heading" data-aos="fade-up">
+                    <div class="eyebrow">Client Feedback</div>
+                    <h2 class="section-title">What Our <span class="text-highlight">Elite</span> Say</h2>
+                    <p class="section-description">Join thousands of satisfied customers who have redefined their style
+                        with Vastraa.</p>
+                </div>
+                <div class="testimonial-wrapper" data-aos="zoom-in">
+                    <div class="swiper testimonial-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="testimonial-card">
+                                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                                    <p class="testimonial-text">
+                                        "I absolutely love the premium quality and elegant designs. Every outfit feels
+                                        luxurious and perfectly tailored. I always receive compliments whenever I wear
+                                        Vastraa collections."
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <div class="author-img">
+                                            <img loading="lazy" decoding="async" src="assets/images/testimonials/client-1.jpg" alt="Emma Richardson">
+                                        </div>
+                                        <div class="author-info">
+                                            <h3 class="author-name">Emma Richardson</h3>
+                                            <span class="author-role">Fashion Stylist</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="testimonial-card">
+                                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                                    <p class="testimonial-text">
+                                        "The craftsmanship and attention to detail are outstanding. From casual wear to
+                                        formal collections, Vastraa delivers a perfect blend of comfort, style, and
+                                        sophistication."
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <div class="author-img">
+                                            <img loading="lazy" decoding="async" src="assets/images/testimonials/client-3.jpg" alt="Daniel Carter">
+                                        </div>
+                                        <div class="author-info">
+                                            <h4 class="author-name">Daniel Carter</h4>
+                                            <span class="author-role">Creative Director</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="testimonial-card">
+                                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                                    <p class="testimonial-text">
+                                        "Shopping with Vastraa has been an amazing experience. The fabrics feel
+                                        incredibly soft, and the modern designs perfectly match my personal style and
+                                        confidence."
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <div class="author-img">
+                                            <img loading="lazy" decoding="async" src="assets/images/testimonials/client-2.jpg" alt="Olivia Bennett">
+                                        </div>
+                                        <div class="author-info">
+                                            <h4 class="author-name">Olivia Bennett</h4>
+                                            <span class="author-role">Lifestyle Blogger</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="testimonial-card">
+                                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                                    <p class="testimonial-text">
+                                        "Vastraa sets a new standard in fashion. The fit, quality, and premium feel make
+                                        every purchase worth it. Their collections always help me stand out with
+                                        confidence."
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <div class="author-img">
+                                            <img loading="lazy" decoding="async" src="assets/images/testimonials/client-4.jpg" alt="Michael Anderson">
+                                        </div>
+                                        <div class="author-info">
+                                            <h4 class="author-name">Michael Anderson</h4>
+                                            <span class="author-role">Business Entrepreneur</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Newsletter Subscription Section -->
+        <section class="newsletter-premium-section">
+            <div class="container-fluid p-0">
+                <div class="newsletter-inner-wrapper" data-aos="zoom-in">
+                    <div class="newsletter-grid">
+                        <div class="newsletter-visual">
+                            <img loading="lazy" decoding="async" src="assets/images/newsletter-bg.jpg" alt="Newsletter" class="news-bg">
+                            <div class="visual-overlay">
+                                <div class="discount-circle">
+                                    <span>Get</span>
+                                    <strong>15%</strong>
+                                    <span>Off</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="newsletter-form-content">
+                            <div class="content-header">
+                                <span class="eyebrow">Stay Connected</span>
+                                <h2 class="news-title">Join the <span class="text-highlight">Vastraa</span> Elite</h2>
+                                <p class="news-desc">Subscribe to receive early access to new arrivals, exclusive style
+                                    guides, and members-only invitations.</p>
+                            </div>
+                            <form class="news-form-premium">
+                                <div class="input-group-custom">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <input type="email" placeholder="Your premium email address" required aria-label="Your premium email address">
+                                </div>
+                                <button type="submit" class="btn-primary theme-btn2 hover-black">
+                                    <span>Subscribe Now</span>
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+                            </form>
+                            <p class="news-privacy">By subscribing, you agree to our
+                                <a href="privacy-policy.html">Privacy Policy</a>. No spam, ever.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Quick View Modal -->
+        <div id="quickViewModal" class="premium-qv-modal">
+            <div class="qv-modal-backdrop" onclick="closeQuickView()"></div>
+            <div class="qv-modal-content">
+                <button class="qv-close-btn" onclick="closeQuickView()">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <div class="qv-grid">
+                    <div class="qv-image-side">
+                        <div class="qv-image-container">
+                            <img loading="lazy" decoding="async" src="assets/images/products/product-1.jpg" alt="Urban Street Hoodie">
+                        </div>
+                    </div>
+                    <div class="qv-details-side">
+                        <span class="qv-category">Streetwear</span>
+                        <h2 class="qv-title">Urban Street Hoodie</h2>
+                        <div class="qv-rating-row">
+                            <div class="qv-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="qv-reviews">(842 Reviews)</span>
+                        </div>
+                        <div class="qv-price-row">
+                            <span class="qv-current-price">$89.00</span>
+                            <span class="qv-old-price">$129.00</span>
+                        </div>
+                        <p class="qv-desc">Premium oversized hoodie with ultra-soft cotton blend and minimalist design.
+                            Crafted for durability and style, it features a heavy-weight fabric perfect for urban
+                            exploration.</p>
+                        <div class="qv-selection-area">
+                            <div class="qv-qty-box">
+                                <span class="qv-label">Quantity</span>
+                                <div class="qty-stepper">
+                                    <button onclick="this.parentNode.querySelector('input').stepDown()">-</button>
+                                    <input type="number" value="1" min="1" aria-label="Quantity">
+                                    <button onclick="this.parentNode.querySelector('input').stepUp()">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="qv-actions">
+                            <button class="btn-primary theme-btn2 hover-white"><span>Add to Cart</span></button>
+                            <button class="qv-wishlist-btn"><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                        <ul class="qv-trust-list">
+                            <li><i class="fa-solid fa-truck-fast"></i> Free Shipping on orders over $500</li>
+                            <li><i class="fa-solid fa-shield"></i> 2-Year Luxury Warranty</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer Section -->
+        <footer class="footer-section">
+            <div class="container">
+                <div class="footer-main-content">
+                    <div class="footer-grid">
+                        <div class="footer-col footer-col-brand" data-aos="fade-up">
+                            <a href="index.html" class="footer-brand-logo">
+                                <img loading="lazy" decoding="async" src="assets/images/logo-white.png" alt="Vastraa">
+                            </a>
+                            <p class="footer-brand-desc">
+                                Redefining modern luxury through curated fashion. Vastraa combines timeless silhouettes
+                                with premium craftsmanship for the discerning individual.
+                            </p>
+                            <div class="footer-social-links">
+                                <a href="javascript:void(0)" class="social-icon-link" title="Facebook">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="social-icon-link" title="Instagram">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="social-icon-link" title="Twitter">
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                </a>
+                                <a href="javascript:void(0)" class="social-icon-link" title="Pinterest">
+                                    <i class="fa-brands fa-pinterest-p"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                            <h3 class="footer-col-title">Quick Links</h3>
+                            <ul class="footer-col-list">
+                                <li><a href="about.html">About us</a></li>
+                                <li><a href="dashboard.html">My account</a></li>
+                                <li><a href="shop.html">Shop</a></li>
+                                <li><a href="blog.html">Blog</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                            <h4 class="footer-col-title">Customer Care</h4>
+                            <ul class="footer-col-list">
+                                <li><a href="track-order.html">Track Your Order</a></li>
+                                <li><a href="shipping-policy.html">Shipping &amp; Delivery</a></li>
+                                <li><a href="return-policy.html">Returns &amp; Exchanges</a></li>
+                                <li><a href="contact.html">Help Center</a></li>
+                                <li><a href="faq.html">FAQ</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                            <h5 class="footer-col-title">Contact Us</h5>
+                            <div class="footer-contact-info">
+                                <div class="footer-contact-item">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>Beverley Rd Brooklyn,<br>New York 11226, USA.</span>
+                                </div>
+                                <div class="footer-contact-item">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <a href="tel:+1882827777">+01 (88) 282 7777</a>
+                                </div>
+                                <div class="footer-contact-item">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <a href="mailto:info@vastraa.com">info@vastraa.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-bottom-inner">
+                        <div class="footer-copyright">
+                            <p>© 2026 <span class="text-white">Jobayer</span>. All Rights Reserved.</p>
+                        </div>
+                        <div class="footer-payment-methods">
+                            <img loading="lazy" decoding="async" src="assets/images/payment-methods.png" alt="Payment Methods" class="payment-img">
+                        </div>
+                        <ul class="footer-legal-links">
+                            <li><a href="privacy-policy.html">Privacy</a></li>
+                            <li><a href="terms-conditions.html">Terms</a></li>
+                            <li><a href="privacy-policy.html">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!-- Back to top -->
+    <div class="back-to-top" id="backToTop">
+        <svg class="progress-circle" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XMS521T3N"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-2XMS521T3N');
+    </script>
+    <!-- Scripts -->
+    <script src="assets/js/bootstrap.bundle.min.html" defer></script>
+    <script src="assets/js/aos.js" defer></script>
+    <script src="assets/js/gsap.min.js" defer></script>
+    <script src="assets/js/fancybox.umd.js" defer></script>
+    <script src="assets/js/swiper-bundle.min.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+
+</html>
